@@ -19,3 +19,6 @@ processed/
 models/
 reports/
 yolo/
+
+kaggle.json
+**/kaggle.json
