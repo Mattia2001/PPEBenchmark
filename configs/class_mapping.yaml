@@ -12,6 +12,7 @@ target_classes:
   1: helmet
   2: safety_vest
   3: gloves
+  4: shoes
 
 datasets:
 
@@ -32,7 +33,6 @@ datasets:
       - ear-mufs
       - hands
       - foot
-      - shoes
       - tools
       - medical-suit
       - safety-suit
