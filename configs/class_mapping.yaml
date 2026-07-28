@@ -22,6 +22,7 @@ datasets:
       helmet: helmet
       safety-vest: safety_vest
       gloves: gloves
+      shoes: shoes
 
     ignored_classes:
       - head
