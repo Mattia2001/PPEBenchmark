@@ -1,0 +1,42 @@
+run_name: sh17_yolo11n_baseline_v1
+model_weights: yolo11n.pt
+training:
+  data: /content/datasets/processed/sh17/dataset.yaml
+  epochs: 100
+  patience: 25
+  imgsz: 640
+  batch: 16
+  device: 0
+  workers: 2
+  cache: false
+  amp: true
+  seed: 42
+  deterministic: true
+  optimizer: auto
+  close_mosaic: 10
+  save: true
+  save_period: 10
+  val: true
+  plots: true
+  verbose: true
+  project: /content/drive/MyDrive/PPEBenchmark/experiments
+  name: sh17_yolo11n_baseline_v1
+  exist_ok: true
+dataset_splits:
+  train: 5667
+  val: 1618
+  test: 814
+dataset_classes:
+  0: person
+  1: helmet
+  2: safety_vest
+  3: gloves
+  4: shoes
+artifact_sha256:
+  dataset.yaml: c7c8bdb9db11b90fc491170f5c7716a03c613bc92df9269bf65ebde67009681f
+  split_manifest.csv: 0e11c142bc5e2deeb1eddff492c293795b8005243742a0d06dfcdbfa80ef7bae
+  class_summary.csv: 3136bf3778a8f778bfeac04c320c33af8345bc79724e5824e27f63f63ee431a0
+  split_summary.csv: 1f1495f55f94e39b1fa3e6aa768570da2a014ff081d4995c59f05a8ac9ce833d
+  statistics.json: 274d4c766f58fd09c673e395e7edcf1b9bcc7fabe014d2acbc7a3d196bb946d6
+  version.json: c95b55d9ec56e7f45646bb80a81000816659414039fdbd1744ebb6bda1666cdd
+  class_mapping.yaml: 45c8e73d29745c27dd23ba159d0161675991f72003e1ca3764fda09967a7ce5f

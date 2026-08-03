@@ -8,15 +8,13 @@ __pycache__/
 # VSCode
 .vscode/
 
-# Models
+# Large training checkpoints
 *.pt
 *.onnx
-*.tflite
 
 # Datasets
 datasets/
 processed/
-models/
 reports/
 yolo/
 

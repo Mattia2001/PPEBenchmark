@@ -1,0 +1,219 @@
+{
+  "schema_version": 2,
+  "created_at_utc": "2026-08-03T11:46:58.550799+00:00",
+  "catalog": {
+    "model_id": "yolo11n_sh17_pictor_v1",
+    "display_name": "YOLO11n \u2014 SH17 + Pictor-PPE",
+    "available": true,
+    "runtime": "TENSORFLOW_LITE",
+    "dataset": "SH17 + Pictor-PPE Approach 01",
+    "is_baseline": false
+  },
+  "artifact": {
+    "filename": "yolo11n_sh17_pictor_v1_best_fp32.tflite",
+    "format": "LiteRT/TFLite",
+    "precision": "FP32",
+    "size_bytes": 10630055,
+    "sha256": "5d98aa13aa603828b41e42cc3ef9990c80cabd2626682ff7c0a88a3203d4ec61"
+  },
+  "source": {
+    "run_name": "sh17_pictor_yolo11n_v1_fastio",
+    "checkpoint": "/content/drive/MyDrive/PPEBenchmark/experiments/sh17_pictor_yolo11n_v1_fastio/weights/best.pt",
+    "checkpoint_sha256": "c382c08adfbf53f22a0bbcd09213aa4e2e30d4388cebbb8d9d8b9e7d016a5064",
+    "training_initialization": "COCO-pretrained yolo11n.pt",
+    "fine_tuned_from_sh17_baseline": false,
+    "training_epochs": 100,
+    "best_validation_epoch": 83,
+    "best_validation_mAP50_95": 0.35019,
+    "dataset_archive_sha256": "59f430fbfa97088b5b2b682c90c47e794613948008307cd6988ef9db2c4f8aeb"
+  },
+  "model": {
+    "architecture": "YOLO11n",
+    "task": "detect",
+    "classes": {
+      "0": "person",
+      "1": "helmet",
+      "2": "safety_vest",
+      "3": "gloves",
+      "4": "shoes"
+    },
+    "input_size": [
+      640,
+      640
+    ],
+    "input_layout": "NCHW",
+    "input_color_space": "RGB",
+    "input_normalization": "uint8 RGB converted to float32 and divided by 255",
+    "nms_embedded": false,
+    "letterbox_required": true
+  },
+  "tensors": {
+    "inputs": [
+      {
+        "name": "serving_default_args_0",
+        "shape": [
+          1,
+          3,
+          640,
+          640
+        ],
+        "dtype": "float32",
+        "quantization": [
+          0.0,
+          0
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "serving_default_output_0_output",
+        "shape": [
+          1,
+          9,
+          8400
+        ],
+        "dtype": "float32",
+        "quantization": [
+          0.0,
+          0
+        ]
+      }
+    ]
+  },
+  "evaluation": {
+    "aggregate": {
+      "evaluated_at_utc": "2026-08-02T17:39:40.983804+00:00",
+      "checkpoint": "/content/drive/MyDrive/PPEBenchmark/experiments/sh17_pictor_yolo11n_v1_fastio/weights/best.pt",
+      "dataset_yaml": "/content/datasets/processed/sh17_pictor_640/dataset.yaml",
+      "images": 966,
+      "annotations": 2902,
+      "overall_metrics": {
+        "metrics/precision(B)": 0.7452476251182522,
+        "metrics/recall(B)": 0.5445767942844963,
+        "metrics/mAP50(B)": 0.602192934050037,
+        "metrics/mAP50-95(B)": 0.38121277349263283,
+        "fitness": 0.38121277349263283
+      },
+      "per_class": {
+        "person": {
+          "ground_truth_instances": 1775,
+          "mAP50_95": 0.682539941344108,
+          "evaluable": true
+        },
+        "helmet": {
+          "ground_truth_instances": 376,
+          "mAP50_95": 0.3776279006150136,
+          "evaluable": true
+        },
+        "safety_vest": {
+          "ground_truth_instances": 52,
+          "mAP50_95": 0.2686991007810494,
+          "evaluable": true
+        },
+        "gloves": {
+          "ground_truth_instances": 264,
+          "mAP50_95": 0.27324320889808357,
+          "evaluable": true
+        },
+        "shoes": {
+          "ground_truth_instances": 435,
+          "mAP50_95": 0.3039537158249093,
+          "evaluable": true
+        }
+      }
+    },
+    "sh17": {
+      "evaluated_at_utc": "2026-08-02T17:39:54.977831+00:00",
+      "checkpoint": "/content/drive/MyDrive/PPEBenchmark/experiments/sh17_pictor_yolo11n_v1_fastio/weights/best.pt",
+      "dataset_yaml": "/content/datasets/processed/sh17_pictor_640/dataset_eval_sh17.yaml",
+      "images": 814,
+      "annotations": 2176,
+      "overall_metrics": {
+        "metrics/precision(B)": 0.744192606487639,
+        "metrics/recall(B)": 0.5579483883594654,
+        "metrics/mAP50(B)": 0.6228909844372734,
+        "metrics/mAP50-95(B)": 0.40313370361737566,
+        "fitness": 0.40313370361737566
+      },
+      "per_class": {
+        "person": {
+          "ground_truth_instances": 1341,
+          "mAP50_95": 0.7209256097240737,
+          "evaluable": true
+        },
+        "helmet": {
+          "ground_truth_instances": 91,
+          "mAP50_95": 0.4058779849565961,
+          "evaluable": true
+        },
+        "safety_vest": {
+          "ground_truth_instances": 45,
+          "mAP50_95": 0.2931963894237298,
+          "evaluable": true
+        },
+        "gloves": {
+          "ground_truth_instances": 264,
+          "mAP50_95": 0.2824045509996607,
+          "evaluable": true
+        },
+        "shoes": {
+          "ground_truth_instances": 435,
+          "mAP50_95": 0.3132639829828182,
+          "evaluable": true
+        }
+      }
+    },
+    "pictor_ppe": {
+      "evaluated_at_utc": "2026-08-02T17:40:04.248573+00:00",
+      "checkpoint": "/content/drive/MyDrive/PPEBenchmark/experiments/sh17_pictor_yolo11n_v1_fastio/weights/best.pt",
+      "dataset_yaml": "/content/datasets/processed/sh17_pictor_640/dataset_eval_pictor_ppe.yaml",
+      "images": 152,
+      "annotations": 726,
+      "overall_metrics": {
+        "metrics/precision(B)": 0.5939835430611763,
+        "metrics/recall(B)": 0.5597888405703034,
+        "metrics/mAP50(B)": 0.5664967754534332,
+        "metrics/mAP50-95(B)": 0.36236435990733257,
+        "fitness": 0.36236435990733257
+      },
+      "per_class": {
+        "person": {
+          "ground_truth_instances": 434,
+          "mAP50_95": 0.5580066437421444,
+          "evaluable": true
+        },
+        "helmet": {
+          "ground_truth_instances": 285,
+          "mAP50_95": 0.37381494676831856,
+          "evaluable": true
+        },
+        "safety_vest": {
+          "ground_truth_instances": 7,
+          "mAP50_95": 0.15527148921153458,
+          "evaluable": true
+        },
+        "gloves": {
+          "ground_truth_instances": 0,
+          "mAP50_95": null,
+          "evaluable": false
+        },
+        "shoes": {
+          "ground_truth_instances": 0,
+          "mAP50_95": null,
+          "evaluable": false
+        }
+      }
+    }
+  },
+  "known_dataset_limitations": [
+    "Pictor-PPE Approach 01 does not annotate gloves or shoes; Pictor-only metrics for those classes are not evaluable.",
+    "One duplicate helmet annotation in the Pictor test split is removed automatically by Ultralytics during evaluation."
+  ],
+  "export_environment": {
+    "python": "3.12.13",
+    "ultralytics": "8.4.112",
+    "torch": "2.11.0+cpu",
+    "tensorflow": "2.20.0",
+    "device": "cpu"
+  }
+}

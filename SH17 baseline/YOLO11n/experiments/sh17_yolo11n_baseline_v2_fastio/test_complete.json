@@ -1,0 +1,20 @@
+{
+  "evaluated_at_utc": "2026-07-30T08:35:38.210538+00:00",
+  "checkpoint": "/content/drive/MyDrive/PPEBenchmark/experiments/sh17_yolo11n_baseline_v2_fastio/weights/best.pt",
+  "split": "test",
+  "images": 814,
+  "overall_metrics": {
+    "metrics/precision(B)": 0.7415888359820305,
+    "metrics/recall(B)": 0.5676557545352863,
+    "metrics/mAP50(B)": 0.6189693684788056,
+    "metrics/mAP50-95(B)": 0.40141840251795147,
+    "fitness": 0.40141840251795147
+  },
+  "per_class_map50_95": {
+    "person": 0.710248686593091,
+    "helmet": 0.3865819528354711,
+    "safety_vest": 0.3278216172647287,
+    "gloves": 0.26635211273940695,
+    "shoes": 0.31608764315705906
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "source_images": 8099,
+  "prepared_images": 8099,
+  "positive_images": 7736,
+  "negative_images": 363,
+  "target_annotations": 22609,
+  "discarded_non_target_annotations": 53385,
+  "invalid_annotations_removed": 0,
+  "duplicate_boxes_removed": 0,
+  "suspicious_annotations_retained": 779,
+  "corrupted_images_removed": 0,
+  "class_annotations": {
+    "gloves": 2790,
+    "shoes": 4560,
+    "helmet": 927,
+    "person": 13802,
+    "safety_vest": 530
+  },
+  "class_images": {
+    "gloves": 1321,
+    "person": 7617,
+    "helmet": 466,
+    "shoes": 1570,
+    "safety_vest": 213
+  },
+  "splits": {
+    "train": 5667,
+    "val": 1618,
+    "test": 814
+  }
+}

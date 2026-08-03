@@ -1,0 +1,4 @@
+split,images,negative_images,person,helmet,safety_vest,gloves,shoes
+train,5667,254,5325,321,149,926,1100
+val,1618,72,1526,93,42,260,307
+test,814,37,766,52,22,135,163

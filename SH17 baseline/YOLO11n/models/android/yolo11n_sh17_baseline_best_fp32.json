@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-07-30T11:56:05.479882+00:00",
+  "artifact": {
+    "filename": "yolo11n_sh17_baseline_best_fp32.tflite",
+    "format": "LiteRT/TFLite",
+    "precision": "FP32",
+    "size_bytes": 10630051,
+    "sha256": "2fb0b1b4b2f96b8a0be58d226857ac2bce35e748f6109b1f54f11feaef4a5f11"
+  },
+  "source": {
+    "run_name": "sh17_yolo11n_baseline_v2_fastio",
+    "checkpoint": "/content/drive/MyDrive/PPEBenchmark/experiments/sh17_yolo11n_baseline_v2_fastio/weights/best.pt",
+    "checkpoint_sha256": "8fa3bdc31be6853cbebb18254b4a7996e6352435b372c83e95bafbef9c45d351",
+    "training_epochs": 100,
+    "best_validation_epoch": 95
+  },
+  "model": {
+    "architecture": "YOLO11n",
+    "task": "detect",
+    "classes": {
+      "0": "person",
+      "1": "helmet",
+      "2": "safety_vest",
+      "3": "gloves",
+      "4": "shoes"
+    },
+    "input_size": [
+      640,
+      640
+    ],
+    "input_layout": "NCHW",
+    "input_color_space": "RGB",
+    "input_normalization": "uint8 RGB converted to float32 and divided by 255",
+    "nms_embedded": false,
+    "letterbox_required": true
+  },
+  "tensors": {
+    "inputs": [
+      {
+        "name": "serving_default_args_0",
+        "shape": [
+          1,
+          3,
+          640,
+          640
+        ],
+        "dtype": "float32",
+        "quantization": [
+          0.0,
+          0
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "serving_default_output_0_output",
+        "shape": [
+          1,
+          9,
+          8400
+        ],
+        "dtype": "float32",
+        "quantization": [
+          0.0,
+          0
+        ]
+      }
+    ]
+  },
+  "export_environment": {
+    "python": "3.12.13",
+    "ultralytics": "8.4.108",
+    "torch": "2.11.0+cpu",
+    "tensorflow": "2.20.0",
+    "device": "cpu"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "created_at_utc": "2026-07-28T16:19:50.828853+00:00",
+  "source_dataset": "/content/datasets/processed/sh17",
+  "derived_dataset": "/content/datasets/processed/sh17_640",
+  "maximum_image_dimension": 640,
+  "jpeg_quality": 95,
+  "images": 8099,
+  "resized_images": 8099,
+  "source_image_gib": 13.228129805997014,
+  "derived_image_gib": 0.6951871030032635,
+  "estimated_ultralytics_disk_cache_gib": 6.191754341125488
+}

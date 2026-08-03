@@ -1,0 +1,45 @@
+run_name: sh17_yolo11n_baseline_v2_fastio
+model_weights: yolo11n.pt
+training:
+  data: /content/datasets/processed/sh17_640/dataset.yaml
+  epochs: 100
+  patience: 25
+  imgsz: 640
+  batch: 0.7
+  device: 0
+  workers: 2
+  cache: disk
+  amp: true
+  seed: 42
+  deterministic: true
+  optimizer: auto
+  close_mosaic: 10
+  save: true
+  save_period: 10
+  val: true
+  plots: true
+  verbose: true
+  project: /content/drive/MyDrive/PPEBenchmark/experiments
+  name: sh17_yolo11n_baseline_v2_fastio
+  exist_ok: true
+dataset_splits:
+  train: 5667
+  val: 1618
+  test: 814
+dataset_classes:
+  0: person
+  1: helmet
+  2: safety_vest
+  3: gloves
+  4: shoes
+artifact_sha256:
+  dataset.yaml: 40c5213d9d3e6cd6869ba3c338aad9b381d8e9d72045aa2b8e3943b1673e2c35
+  split_manifest.csv: 0e11c142bc5e2deeb1eddff492c293795b8005243742a0d06dfcdbfa80ef7bae
+  class_summary.csv: 3136bf3778a8f778bfeac04c320c33af8345bc79724e5824e27f63f63ee431a0
+  split_summary.csv: 1f1495f55f94e39b1fa3e6aa768570da2a014ff081d4995c59f05a8ac9ce833d
+  statistics.json: 274d4c766f58fd09c673e395e7edcf1b9bcc7fabe014d2acbc7a3d196bb946d6
+  version.json: 988520a27b4686f160ad6bb56527c6dac7028441e3fea5ee6d30c67427eb9fd8
+  class_mapping.yaml: 45c8e73d29745c27dd23ba159d0161675991f72003e1ca3764fda09967a7ce5f
+  resize_manifest.csv: bd5c18666c16e1f2b3b5ee1b7bf34bf0649b66f31ae30bb95c590280d8d092c1
+  resize_statistics.json: 4187eac3f099d8804ee258c43fd1b69ff4a26e296a0cba443caccd9e085880ab
+evaluation_batch_size: 32
