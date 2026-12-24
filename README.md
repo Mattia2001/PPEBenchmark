@@ -12,18 +12,22 @@ independent and reproducible.
 
 ```text
 PPEBenchmark/
-|-- SH17 baseline/
+|-- dataset_v1/
+|   |-- SH17 baseline/
 |   `-- YOLO11n/
 |       |-- notebooks/       # Complete SH17 Colab pipeline
 |       |-- configs/         # Class and dataset mappings
 |       |-- scripts/         # Standalone Python utilities
 |       |-- experiments/     # Completed run and preserved historical runs
 |       `-- models/android/  # FP32 TFLite deployment artifacts
-`-- SH17 + Pictor_PPE/
-    |-- YOLO11n/
-    |   |-- notebooks/       # Audit, preparation, merge, train and export
-    |   `-- models/android/  # FP32 TFLite deployment artifacts
-    `-- YOLO26n/             # Next controlled architecture experiment
+|   |-- SH17 + Pictor_PPE/
+|   |-- YOLO11n/
+|   |   |-- notebooks/       # Audit, preparation, merge, train and export
+|   |   `-- models/android/  # FP32 TFLite deployment artifacts
+|   `-- YOLO26n/             # Completed controlled architecture experiment
+|-- dataset_v2/              # Expanded, harmonized training corpus
+|-- dataset_v3/              # Later dataset-pipeline experiments
+`-- final_adjustments/       # Model export and quantization experiments
 ```
 
 ## Reproducibility policy
