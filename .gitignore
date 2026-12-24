@@ -20,3 +20,14 @@ yolo/
 
 kaggle.json
 **/kaggle.json
+
+# Research-software outputs and private experiment data
+research_software/**/runs/
+research_software/**/quality_*_v*/
+research_software/**/rep_*/
+research_software/**/*.zip
+research_software/**/*.mp4
+research_software/**/*.jpg
+research_software/**/*.jpeg
+research_software/**/*.png
+research_software/**/__pycache__/

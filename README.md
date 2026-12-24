@@ -27,7 +27,8 @@ PPEBenchmark/
 |   `-- YOLO26n/             # Completed controlled architecture experiment
 |-- dataset_v2/              # Expanded, harmonized training corpus
 |-- dataset_v3/              # Later dataset-pipeline experiments
-`-- final_adjustments/       # Model export and quantization experiments
+|-- final_adjustments/       # Model export and quantization experiments
+`-- research_software/       # Simulator, replay, and field-analysis source
 ```
 
 ## Reproducibility policy
@@ -39,6 +40,9 @@ PPEBenchmark/
 - Historical interrupted runs are retained under `experiments/archive` and are
   not confused with the completed reference run.
 - Kaggle credentials are always ignored.
+- `research_software/` contains source and workflow notes only; field videos,
+  annotations, acquisition ZIPs, training runs, and notebook outputs stay out
+  of Git. See its README for the original workspace layout.
 
 The current reference results are documented in the README/report stored inside
 each model directory.
